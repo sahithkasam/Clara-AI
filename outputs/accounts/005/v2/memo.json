@@ -1,0 +1,35 @@
+{
+  "account_id": "005",
+  "company_name": "GreenField Facility Maintenance",
+  "business_hours": {
+    "days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri"
+    ],
+    "start": "06:00",
+    "end": "18:00",
+    "timezone": "CT"
+  },
+  "office_address": "5000 Campus Loop, Austin, TX 78701",
+  "services_supported": [
+    "Facility maintenance intake",
+    "HVAC dispatch",
+    "Electrical dispatch"
+  ],
+  "emergency_definition": [
+    "fire alarm",
+    "elevator stuck with occupant",
+    "water leak"
+  ],
+  "emergency_routing_rules": "Transfer to 24/7 dispatch. If transfer fails after 60 seconds, collect full details and mark emergency for dispatch follow-up.",
+  "non_emergency_routing_rules": "Collect request and promise follow-up.",
+  "call_transfer_rules": "Transfer timeout 60 seconds; fallback is message intake.",
+  "integration_constraints": "Internal ticketing only; do not create tickets automatically.",
+  "after_hours_flow_summary": "Emergency collection includes name/phone/address first.",
+  "office_hours_flow_summary": "Standard receptionist flow.",
+  "questions_or_unknowns": [],
+  "notes": ""
+}

@@ -1,0 +1,39 @@
+{
+  "account_id": "001",
+  "company_name": "NorthStar Fire Protection",
+  "business_hours": {
+    "days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri"
+    ],
+    "start": "08:00",
+    "end": "17:00",
+    "timezone": null
+  },
+  "office_address": "10 Industrial Way, Albany, NY 12205",
+  "services_supported": [
+    "Fire alarm inspection",
+    "Sprinkler inspection",
+    "Emergency leak response"
+  ],
+  "emergency_definition": [
+    "active sprinkler leak",
+    "fire alarm triggered",
+    "water flowing"
+  ],
+  "emergency_routing_rules": "After hours, transfer to on-call technician. If no answer, call dispatcher.",
+  "non_emergency_routing_rules": "Collect details and route to office queue for next business day follow-up.",
+  "call_transfer_rules": "Try primary on-call number for 30 seconds, then fallback dispatcher number.",
+  "integration_constraints": "Uses ServiceTrade. Never create sprinkler jobs automatically.",
+  "after_hours_flow_summary": null,
+  "office_hours_flow_summary": null,
+  "questions_or_unknowns": [
+    "business_hours.timezone",
+    "after_hours_flow_summary",
+    "office_hours_flow_summary"
+  ],
+  "notes": "Demo call; routing numbers not confirmed."
+}

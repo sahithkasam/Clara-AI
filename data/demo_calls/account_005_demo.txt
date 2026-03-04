@@ -1,0 +1,22 @@
+Account ID: 005
+Company Name: GreenField Facility Maintenance
+Business Hours: Mon-Fri 6am-6pm
+Office Address: 5000 Campus Loop, Austin, TX 78701
+Services Supported:
+- Facility maintenance intake
+- HVAC dispatch
+- Electrical dispatch
+
+Emergency Definition: water leak, elevator stuck with occupant, fire alarm.
+
+Emergency Routing Rules:
+Transfer to 24/7 dispatch.
+
+Non-Emergency Routing Rules:
+Collect request and promise follow-up.
+
+Call Transfer Rules:
+Try dispatch for 30 seconds; if fails, collect details and email dispatch.
+
+Integration Constraints:
+Uses internal ticketing; no external system access.

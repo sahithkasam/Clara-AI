@@ -1,0 +1,21 @@
+Account ID: 002
+Company Name: BlueRiver HVAC Services
+Business Hours: Mon-Fri 7am-6pm
+Office Address: 55 Lakeview Dr, Tampa, FL 33602
+Services Supported:
+- AC repair
+- Preventive maintenance
+
+Emergency Definition: no cooling for senior residents, carbon monoxide alarm.
+
+Emergency Routing Rules:
+Transfer emergencies to after-hours line.
+
+Non-Emergency Routing Rules:
+Collect issue details and preferred callback time.
+
+Call Transfer Rules:
+Attempt transfer; if transfer fails, take a message and promise follow-up.
+
+Integration Constraints:
+No calendar access; do not schedule appointments.

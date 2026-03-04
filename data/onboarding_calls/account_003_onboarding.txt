@@ -1,0 +1,23 @@
+Account ID: 003
+Timezone: MT
+Business Hours: Mon-Fri 9am-5pm
+
+Emergency Definition: sparks; burning smell; outage in critical area
+
+Emergency Routing Rules:
+Use emergency phone tree. If transfer fails, collect details and instruct caller to contact emergency services if there is immediate danger.
+
+Non-Emergency Routing Rules:
+Collect details; office will call back next business day.
+
+Call Transfer Rules:
+Try emergency tree for 60 seconds, then fallback to voicemail intake.
+
+Integration Constraints:
+No CRM integration.
+
+Office Hours Flow:
+Collect name + number; route to electrician dispatch.
+
+After Hours Flow:
+Confirm emergency and escalate appropriately.

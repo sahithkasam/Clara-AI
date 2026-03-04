@@ -1,0 +1,23 @@
+Account ID: 005
+Timezone: CT
+Business Hours: Mon-Fri 6am-6pm
+
+Emergency Definition: fire alarm; elevator stuck with occupant; water leak
+
+Emergency Routing Rules:
+Transfer to 24/7 dispatch. If transfer fails after 60 seconds, collect full details and mark emergency for dispatch follow-up.
+
+Non-Emergency Routing Rules:
+After hours: collect request details and promise callback during business hours.
+
+Call Transfer Rules:
+Transfer timeout 60 seconds; fallback is message intake.
+
+Integration Constraints:
+Internal ticketing only; do not create tickets automatically.
+
+Office Hours Flow:
+Standard receptionist flow.
+
+After Hours Flow:
+Emergency collection includes name/phone/address first.

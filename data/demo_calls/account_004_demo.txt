@@ -1,0 +1,21 @@
+Account ID: 004
+Company Name: SafeSprinkler Alarm Co
+Business Hours: Mon-Fri 8am-4pm
+Office Address: 88 Harbor Rd, Boston, MA 02110
+Services Supported:
+- Sprinkler repair
+- Alarm monitoring
+
+Emergency Definition: sprinkler leak, alarm panel showing fire condition.
+
+Emergency Routing Rules:
+Route to monitoring center.
+
+Non-Emergency Routing Rules:
+Collect caller info and system location.
+
+Call Transfer Rules:
+Primary transfer then fallback to monitoring center.
+
+Integration Constraints:
+ServiceTrade is read-only; do not create any jobs.

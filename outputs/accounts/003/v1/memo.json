@@ -1,0 +1,38 @@
+{
+  "account_id": "003",
+  "company_name": "Apex Electrical Contractors",
+  "business_hours": {
+    "days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri"
+    ],
+    "start": "09:00",
+    "end": "17:00",
+    "timezone": null
+  },
+  "office_address": "200 Market St, Denver, CO 80202",
+  "services_supported": [
+    "Electrical troubleshooting",
+    "Panel upgrades"
+  ],
+  "emergency_definition": [
+    "sparks",
+    "burning smell",
+    "power outage in critical area"
+  ],
+  "emergency_routing_rules": "Escalate to emergency phone tree.",
+  "non_emergency_routing_rules": "Collect details; office will call back.",
+  "call_transfer_rules": "Try transfer for 45 seconds then fallback to voicemail intake.",
+  "integration_constraints": "No CRM integration during pilot.",
+  "after_hours_flow_summary": null,
+  "office_hours_flow_summary": null,
+  "questions_or_unknowns": [
+    "business_hours.timezone",
+    "after_hours_flow_summary",
+    "office_hours_flow_summary"
+  ],
+  "notes": ""
+}

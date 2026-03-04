@@ -1,0 +1,21 @@
+Account ID: 003
+Company Name: Apex Electrical Contractors
+Business Hours: Mon-Fri 9am-5pm
+Office Address: 200 Market St, Denver, CO 80202
+Services Supported:
+- Electrical troubleshooting
+- Panel upgrades
+
+Emergency Definition: sparks, burning smell, power outage in critical area.
+
+Emergency Routing Rules:
+Escalate to emergency phone tree.
+
+Non-Emergency Routing Rules:
+Collect details; office will call back.
+
+Call Transfer Rules:
+Try transfer for 45 seconds then fallback to voicemail intake.
+
+Integration Constraints:
+No CRM integration during pilot.

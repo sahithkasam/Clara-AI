@@ -1,0 +1,33 @@
+{
+  "account_id": "004",
+  "company_name": "SafeSprinkler Alarm Co",
+  "business_hours": {
+    "days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri"
+    ],
+    "start": "08:00",
+    "end": "16:00",
+    "timezone": "ET"
+  },
+  "office_address": "88 Harbor Rd, Boston, MA 02110",
+  "services_supported": [
+    "Sprinkler repair",
+    "Alarm monitoring"
+  ],
+  "emergency_definition": [
+    "sprinkler leak",
+    "alarm panel fire condition"
+  ],
+  "emergency_routing_rules": "Transfer to monitoring center immediately. If transfer fails after 60 seconds, collect details and notify monitoring center.",
+  "non_emergency_routing_rules": "Collect caller info, site address, and system location.",
+  "call_transfer_rules": "60 second timeout, then fallback.",
+  "integration_constraints": "ServiceTrade read-only. Never create jobs.",
+  "after_hours_flow_summary": "Emergency flow requires address.",
+  "office_hours_flow_summary": "Intake then transfer.",
+  "questions_or_unknowns": [],
+  "notes": ""
+}

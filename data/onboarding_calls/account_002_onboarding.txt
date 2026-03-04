@@ -1,0 +1,23 @@
+Account ID: 002
+Timezone: ET
+Business Hours: Mon-Fri 7am-6pm
+
+Emergency Definition: carbon monoxide alarm; no cooling for senior residents
+
+Emergency Routing Rules:
+Transfer to after-hours manager. If fails after 60 seconds, take full message and mark urgent.
+
+Non-Emergency Routing Rules:
+After hours: collect details; schedule callback during business hours (do not book appointments).
+
+Call Transfer Rules:
+Transfer timeout is 60 seconds. One retry is allowed.
+
+Integration Constraints:
+No calendar access. Do not schedule appointments.
+
+Office Hours Flow:
+Standard intake and transfer based on request type.
+
+After Hours Flow:
+Emergency vs non-emergency handling as defined; emergencies require address.

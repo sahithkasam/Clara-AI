@@ -1,0 +1,37 @@
+{
+  "account_id": "002",
+  "company_name": "BlueRiver HVAC Services",
+  "business_hours": {
+    "days": [
+      "Mon",
+      "Tue",
+      "Wed",
+      "Thu",
+      "Fri"
+    ],
+    "start": "07:00",
+    "end": "18:00",
+    "timezone": null
+  },
+  "office_address": "55 Lakeview Dr, Tampa, FL 33602",
+  "services_supported": [
+    "AC repair",
+    "Preventive maintenance"
+  ],
+  "emergency_definition": [
+    "no cooling for senior residents",
+    "carbon monoxide alarm"
+  ],
+  "emergency_routing_rules": "Transfer emergencies to after-hours line.",
+  "non_emergency_routing_rules": "Collect issue details and preferred callback time.",
+  "call_transfer_rules": "Attempt transfer; if transfer fails, take a message and promise follow-up.",
+  "integration_constraints": "No calendar access; do not schedule appointments.",
+  "after_hours_flow_summary": null,
+  "office_hours_flow_summary": null,
+  "questions_or_unknowns": [
+    "business_hours.timezone",
+    "after_hours_flow_summary",
+    "office_hours_flow_summary"
+  ],
+  "notes": ""
+}

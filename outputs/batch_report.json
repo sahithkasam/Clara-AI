@@ -1,0 +1,155 @@
+{
+  "demo_pipeline": {
+    "processed": 5,
+    "skipped": 0,
+    "errored": 0,
+    "total": 5,
+    "items": [
+      {
+        "input": "/Users/user/Desktop/ZenTrades ASS/clara-agent-pipeline/data/demo_calls/account_001_demo.txt",
+        "pipeline": "demo",
+        "version": "v1",
+        "account_id": "001",
+        "status": "processed",
+        "outputs": {
+          "memo": "/Users/user/Desktop/ZenTrades ASS/clara-agent-pipeline/outputs/accounts/001/v1/memo.json",
+          "agent_spec": "/Users/user/Desktop/ZenTrades ASS/clara-agent-pipeline/outputs/accounts/001/v1/agent_spec.json"
+        }
+      },
+      {
+        "input": "/Users/user/Desktop/ZenTrades ASS/clara-agent-pipeline/data/demo_calls/account_002_demo.txt",
+        "pipeline": "demo",
+        "version": "v1",
+        "account_id": "002",
+        "status": "processed",
+        "outputs": {
+          "memo": "/Users/user/Desktop/ZenTrades ASS/clara-agent-pipeline/outputs/accounts/002/v1/memo.json",
+          "agent_spec": "/Users/user/Desktop/ZenTrades ASS/clara-agent-pipeline/outputs/accounts/002/v1/agent_spec.json"
+        }
+      },
+      {
+        "input": "/Users/user/Desktop/ZenTrades ASS/clara-agent-pipeline/data/demo_calls/account_003_demo.txt",
+        "pipeline": "demo",
+        "version": "v1",
+        "account_id": "003",
+        "status": "processed",
+        "outputs": {
+          "memo": "/Users/user/Desktop/ZenTrades ASS/clara-agent-pipeline/outputs/accounts/003/v1/memo.json",
+          "agent_spec": "/Users/user/Desktop/ZenTrades ASS/clara-agent-pipeline/outputs/accounts/003/v1/agent_spec.json"
+        }
+      },
+      {
+        "input": "/Users/user/Desktop/ZenTrades ASS/clara-agent-pipeline/data/demo_calls/account_004_demo.txt",
+        "pipeline": "demo",
+        "version": "v1",
+        "account_id": "004",
+        "status": "processed",
+        "outputs": {
+          "memo": "/Users/user/Desktop/ZenTrades ASS/clara-agent-pipeline/outputs/accounts/004/v1/memo.json",
+          "agent_spec": "/Users/user/Desktop/ZenTrades ASS/clara-agent-pipeline/outputs/accounts/004/v1/agent_spec.json"
+        }
+      },
+      {
+        "input": "/Users/user/Desktop/ZenTrades ASS/clara-agent-pipeline/data/demo_calls/account_005_demo.txt",
+        "pipeline": "demo",
+        "version": "v1",
+        "account_id": "005",
+        "status": "processed",
+        "outputs": {
+          "memo": "/Users/user/Desktop/ZenTrades ASS/clara-agent-pipeline/outputs/accounts/005/v1/memo.json",
+          "agent_spec": "/Users/user/Desktop/ZenTrades ASS/clara-agent-pipeline/outputs/accounts/005/v1/agent_spec.json"
+        }
+      }
+    ]
+  },
+  "onboarding_pipeline": {
+    "processed": 5,
+    "skipped": 0,
+    "errored": 0,
+    "missing_v1": 0,
+    "unassigned": 0,
+    "total": 5,
+    "items": [
+      {
+        "input": "/Users/user/Desktop/ZenTrades ASS/clara-agent-pipeline/data/onboarding_calls/account_001_onboarding.txt",
+        "pipeline": "onboarding",
+        "version": "v2",
+        "account_id": "001",
+        "candidates": [
+          "/Users/user/Desktop/ZenTrades ASS/clara-agent-pipeline/data/onboarding_calls/account_001_onboarding.txt"
+        ],
+        "selected": "/Users/user/Desktop/ZenTrades ASS/clara-agent-pipeline/data/onboarding_calls/account_001_onboarding.txt",
+        "status": "processed",
+        "outputs": {
+          "memo": "/Users/user/Desktop/ZenTrades ASS/clara-agent-pipeline/outputs/accounts/001/v2/memo.json",
+          "agent_spec": "/Users/user/Desktop/ZenTrades ASS/clara-agent-pipeline/outputs/accounts/001/v2/agent_spec.json",
+          "changelog": "/Users/user/Desktop/ZenTrades ASS/clara-agent-pipeline/outputs/accounts/001/v2/changelog.md"
+        }
+      },
+      {
+        "input": "/Users/user/Desktop/ZenTrades ASS/clara-agent-pipeline/data/onboarding_calls/account_002_onboarding.txt",
+        "pipeline": "onboarding",
+        "version": "v2",
+        "account_id": "002",
+        "candidates": [
+          "/Users/user/Desktop/ZenTrades ASS/clara-agent-pipeline/data/onboarding_calls/account_002_onboarding.txt"
+        ],
+        "selected": "/Users/user/Desktop/ZenTrades ASS/clara-agent-pipeline/data/onboarding_calls/account_002_onboarding.txt",
+        "status": "processed",
+        "outputs": {
+          "memo": "/Users/user/Desktop/ZenTrades ASS/clara-agent-pipeline/outputs/accounts/002/v2/memo.json",
+          "agent_spec": "/Users/user/Desktop/ZenTrades ASS/clara-agent-pipeline/outputs/accounts/002/v2/agent_spec.json",
+          "changelog": "/Users/user/Desktop/ZenTrades ASS/clara-agent-pipeline/outputs/accounts/002/v2/changelog.md"
+        }
+      },
+      {
+        "input": "/Users/user/Desktop/ZenTrades ASS/clara-agent-pipeline/data/onboarding_calls/account_003_onboarding.txt",
+        "pipeline": "onboarding",
+        "version": "v2",
+        "account_id": "003",
+        "candidates": [
+          "/Users/user/Desktop/ZenTrades ASS/clara-agent-pipeline/data/onboarding_calls/account_003_onboarding.txt"
+        ],
+        "selected": "/Users/user/Desktop/ZenTrades ASS/clara-agent-pipeline/data/onboarding_calls/account_003_onboarding.txt",
+        "status": "processed",
+        "outputs": {
+          "memo": "/Users/user/Desktop/ZenTrades ASS/clara-agent-pipeline/outputs/accounts/003/v2/memo.json",
+          "agent_spec": "/Users/user/Desktop/ZenTrades ASS/clara-agent-pipeline/outputs/accounts/003/v2/agent_spec.json",
+          "changelog": "/Users/user/Desktop/ZenTrades ASS/clara-agent-pipeline/outputs/accounts/003/v2/changelog.md"
+        }
+      },
+      {
+        "input": "/Users/user/Desktop/ZenTrades ASS/clara-agent-pipeline/data/onboarding_calls/account_004_onboarding.txt",
+        "pipeline": "onboarding",
+        "version": "v2",
+        "account_id": "004",
+        "candidates": [
+          "/Users/user/Desktop/ZenTrades ASS/clara-agent-pipeline/data/onboarding_calls/account_004_onboarding.txt"
+        ],
+        "selected": "/Users/user/Desktop/ZenTrades ASS/clara-agent-pipeline/data/onboarding_calls/account_004_onboarding.txt",
+        "status": "processed",
+        "outputs": {
+          "memo": "/Users/user/Desktop/ZenTrades ASS/clara-agent-pipeline/outputs/accounts/004/v2/memo.json",
+          "agent_spec": "/Users/user/Desktop/ZenTrades ASS/clara-agent-pipeline/outputs/accounts/004/v2/agent_spec.json",
+          "changelog": "/Users/user/Desktop/ZenTrades ASS/clara-agent-pipeline/outputs/accounts/004/v2/changelog.md"
+        }
+      },
+      {
+        "input": "/Users/user/Desktop/ZenTrades ASS/clara-agent-pipeline/data/onboarding_calls/account_005_onboarding.txt",
+        "pipeline": "onboarding",
+        "version": "v2",
+        "account_id": "005",
+        "candidates": [
+          "/Users/user/Desktop/ZenTrades ASS/clara-agent-pipeline/data/onboarding_calls/account_005_onboarding.txt"
+        ],
+        "selected": "/Users/user/Desktop/ZenTrades ASS/clara-agent-pipeline/data/onboarding_calls/account_005_onboarding.txt",
+        "status": "processed",
+        "outputs": {
+          "memo": "/Users/user/Desktop/ZenTrades ASS/clara-agent-pipeline/outputs/accounts/005/v2/memo.json",
+          "agent_spec": "/Users/user/Desktop/ZenTrades ASS/clara-agent-pipeline/outputs/accounts/005/v2/agent_spec.json",
+          "changelog": "/Users/user/Desktop/ZenTrades ASS/clara-agent-pipeline/outputs/accounts/005/v2/changelog.md"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+Account ID: 001
+Company Name: NorthStar Fire Protection
+Business Hours: Mon-Fri 8am-5pm
+Office Address: 10 Industrial Way, Albany, NY 12205
+Services Supported:
+- Fire alarm inspection
+- Sprinkler inspection
+- Emergency leak response
+
+Emergency Definition: active sprinkler leak, fire alarm triggered, water flowing.
+
+Emergency Routing Rules:
+After hours, transfer to on-call technician. If no answer, call dispatcher.
+
+Non-Emergency Routing Rules:
+Collect details and route to office queue for next business day follow-up.
+
+Call Transfer Rules:
+Try primary on-call number for 30 seconds, then fallback dispatcher number.
+
+Integration Constraints:
+Uses ServiceTrade. Never create sprinkler jobs automatically.
+
+Notes:
+Demo call; routing numbers not confirmed.

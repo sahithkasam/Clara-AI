@@ -1,0 +1,74 @@
+{
+  "tasks": [
+    {
+      "account_id": "001",
+      "version": "v1",
+      "status": "created",
+      "source": "account_001_demo.txt",
+      "created_at": "2026-03-04T20:09:00.899970Z"
+    },
+    {
+      "account_id": "002",
+      "version": "v1",
+      "status": "created",
+      "source": "account_002_demo.txt",
+      "created_at": "2026-03-04T20:09:00.903246Z"
+    },
+    {
+      "account_id": "003",
+      "version": "v1",
+      "status": "created",
+      "source": "account_003_demo.txt",
+      "created_at": "2026-03-04T20:09:00.906360Z"
+    },
+    {
+      "account_id": "004",
+      "version": "v1",
+      "status": "created",
+      "source": "account_004_demo.txt",
+      "created_at": "2026-03-04T20:09:00.909672Z"
+    },
+    {
+      "account_id": "005",
+      "version": "v1",
+      "status": "created",
+      "source": "account_005_demo.txt",
+      "created_at": "2026-03-04T20:09:00.913539Z"
+    },
+    {
+      "account_id": "001",
+      "version": "v2",
+      "status": "created",
+      "source": "account_001_onboarding.txt",
+      "created_at": "2026-03-04T20:09:00.933071Z"
+    },
+    {
+      "account_id": "002",
+      "version": "v2",
+      "status": "created",
+      "source": "account_002_onboarding.txt",
+      "created_at": "2026-03-04T20:09:00.936938Z"
+    },
+    {
+      "account_id": "003",
+      "version": "v2",
+      "status": "created",
+      "source": "account_003_onboarding.txt",
+      "created_at": "2026-03-04T20:09:00.942141Z"
+    },
+    {
+      "account_id": "004",
+      "version": "v2",
+      "status": "created",
+      "source": "account_004_onboarding.txt",
+      "created_at": "2026-03-04T20:09:00.946170Z"
+    },
+    {
+      "account_id": "005",
+      "version": "v2",
+      "status": "created",
+      "source": "account_005_onboarding.txt",
+      "created_at": "2026-03-04T20:09:00.952697Z"
+    }
+  ]
+}

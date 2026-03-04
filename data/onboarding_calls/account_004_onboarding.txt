@@ -1,0 +1,23 @@
+Account ID: 004
+Timezone: ET
+Business Hours: Mon-Fri 8am-4pm
+
+Emergency Definition: sprinkler leak; alarm panel fire condition
+
+Emergency Routing Rules:
+Transfer to monitoring center immediately. If transfer fails after 60 seconds, collect details and notify monitoring center.
+
+Non-Emergency Routing Rules:
+Collect caller info, site address, and system location.
+
+Call Transfer Rules:
+60 second timeout, then fallback.
+
+Integration Constraints:
+ServiceTrade read-only. Never create jobs.
+
+Office Hours Flow:
+Intake then transfer.
+
+After Hours Flow:
+Emergency flow requires address.

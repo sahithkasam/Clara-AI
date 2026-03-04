@@ -1,0 +1,24 @@
+`Account ID: 001
+Timezone: ET
+Business Hours: Mon-Fri 8am-5pm
+
+Emergency Definition: active sprinkler leak; fire alarm triggered; water flowing
+
+Emergency Routing Rules:
+1) Transfer to on-call tech
+2) If no answer after 60 seconds, transfer to dispatcher
+
+Non-Emergency Routing Rules:
+During after-hours: collect details and promise callback next business day.
+
+Call Transfer Rules:
+Try primary for 60 seconds, then fallback dispatcher.
+
+Integration Constraints:
+ServiceTrade is allowed for lookups only. Never create sprinkler jobs.
+
+Office Hours Flow:
+Greet, ask purpose, collect name + phone, route/transfer.
+
+After Hours Flow:
+Greet, ask purpose, confirm emergency; if emergency collect name/phone/address immediately; attempt transfer; if fail take details and reassure follow-up.
