@@ -104,7 +104,7 @@ Open `http://localhost:5678`.
 ### Import the workflow
 
 1. In n8n, go to **Workflows** → **Import from File**
-2. Import [workflows/n8n_workflow.json](clara-agent-pipeline/workflows/n8n_workflow.json)
+2. Import [workflows/n8n_workflow.json](workflows/n8n_workflow.json)
 3. Update the Execute Command node working directory if needed, so it runs from the repo root.
 
 ### Environment variables
